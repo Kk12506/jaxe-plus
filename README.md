@@ -91,7 +91,7 @@ Configure **Launcher Input** (`Controller + Keyboard`, `Keyboard Only`, `Control
 
 ## Installation
 
-1. Download the latest **`jaxe.ps1`** from the [Releases](https://github.com) page.
+1. Download the latest **`jaxe.ps1`** from the [Releases](https://github.com/Kk12506/jaxe-plus/releases) page.
 2. Back up your stock `jaxe.ps1` (for example, rename it to `jaxe.ps1.bak`).
 3. Place the downloaded **`jaxe.ps1`** into your `jaxe` root folder.
 4. Run **`jaxe Launcher.cmd`** — your existing `jaxe.ini`, saves, and shader cache carry over automatically. *(Note: Official upstream updates overwrite `jaxe.ps1`, so use **Check for Jaxe+ Update** in Tools or keep a backup handy.)*
